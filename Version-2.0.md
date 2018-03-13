@@ -5,3 +5,11 @@ Version 1.0 added configurability to this extension, allowing users to choose wh
 # Version 2.0
 
 With the release of version 2.0, all sites are now whitelisted -- meaning this extension does nothing by default -- and users need to add to the blacklist any troublesome sites that they visit. Adding to the blacklist can be very quickly accomplished by using the "Browser Action" button.
+
+## Usage
+
+The easiest way to add a site to the blacklist is to click on the extension icon ![inactive icon](https://raw.githubusercontent.com/jswanner/DontFuckWithPaste/09339b4f43d5bac9ddbdeea75051c6d9c017951f/clipboard-inactive-32.png), then optionally edit the auto-generated pattern, lastly click "Save":
+
+![New pattern dialog example](https://raw.githubusercontent.com/jswanner/DontFuckWithPaste/73e5d11eba02213ae28ac0ced28f54a1d1af6a09/dialog-example.png)
+
+After that, the extension icon should now be blue, meaning the extension is active for your current tab: ![active icon](https://raw.githubusercontent.com/jswanner/DontFuckWithPaste/73e5d11eba02213ae28ac0ced28f54a1d1af6a09/clipboard-active-32.png)
